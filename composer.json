@@ -1,0 +1,64 @@
+{
+    "name": "sendhiiv/sendhiiv-php",
+    "description": "Official PHP SDK for Sendhiiv: send email and SMS, verify one-time codes, and use Sendhiiv as a Laravel mail driver.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "sendhiiv",
+        "email",
+        "sms",
+        "otp",
+        "transactional email",
+        "laravel",
+        "mail"
+    ],
+    "homepage": "https://sendhiiv.com/docs/sdks/",
+    "authors": [
+        {
+            "name": "Sendhiiv",
+            "email": "support@sendhiiv.com"
+        }
+    ],
+    "support": {
+        "docs": "https://sendhiiv.com/docs/",
+        "email": "support@sendhiiv.com"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "illuminate/mail": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0",
+        "symfony/mailer": "^6.4 || ^7.0 || ^8.0"
+    },
+    "suggest": {
+        "laravel/framework": "Use Sendhiiv as a Laravel mail driver (MAIL_MAILER=sendhiiv)"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sendhiiv\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sendhiiv\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sendhiiv\\Laravel\\SendhiivServiceProvider"
+            ],
+            "aliases": {
+                "Sendhiiv": "Sendhiiv\\Laravel\\Facades\\Sendhiiv"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
